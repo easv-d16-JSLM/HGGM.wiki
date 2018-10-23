@@ -12,31 +12,31 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 
  - OpenID, OAuth
  - LDAP, etc. identity provider (server)
- - User profile
-	 - qualifications
+ - *User profile
+	 - *qualifications
 	   - if user has a qualification
 	   - if user is elligable to award qualification to other users
 	   - who awarded user a qualification
-	 - roles
+	 - *roles
 	 - dates (sign up)
          - audit log (role membership)
- - permissions
+ - *permissions
 	 - customizable groups have customizable permissions, users are added to groups
- - user management
+ - *user management
 	 - change info
 	 - kick etc
- - recruitment
+ - *recruitment
 	 - user flow after applying (use case diagram)
 	 - recruit registers, applies for membership, coordinates with recruiter, passes interview, gets elevated to FNG
- - Embeded apps
-	 - **Discourse**
+ - *Embeded apps
+	 - ***Discourse**
 	 - owncloud
 	 - BookStack
 	 - add other generic iframes
  - Teamspeak
 	 - add groups on TS based on those in HGGM (server groups, cahnnels groups)
 	 - TS query
- - Events
+ - *Events
 	 - announcing events
 		 - propose events
 		 - approve events
@@ -45,7 +45,7 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 	 - Sign-up
 		 - simple
 			 - will attend, will not attend
-		 - slot in position slots
+		 - *slot in position slots
 			 - on event creation create slotting table
 			 - slots have
 				 - restrictions
@@ -57,7 +57,7 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 				 - option to slot out
 					 - allowed or not
 					 - restricted by time
-				 - queue
+				 - *queue
 					 - slot on already filled positions
 				 - creature comforts in designing sign-up slot tables
 	 - Attendance
