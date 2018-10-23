@@ -1,6 +1,6 @@
  # HeadingHardcoreGamingGroupManager
 
-is HR tool for big and/or complex clans, guilds, units, generally groups of people gaming on a more organized level.
+is HR self hosted tool for big and/or complex clans, guilds, units, generally groups of people gaming on a more organized level.
 
 - stores information about members, processes new recruits
 - provides a place for members to interact with leaders and organizers of gaming events
@@ -10,15 +10,13 @@ is HR tool for big and/or complex clans, guilds, units, generally groups of peop
 
 ## Features
 
- - OpenID, OAuth, LDAP, etc. identity provider (server)
+ - OpenID, OAuth
+ - LDAP, etc. identity provider (server)
  - User profile
 	 - qualifications
-	 - status - admin customizable
-		 - recruit
-		 - FNG
-		 - regular
-		 - etc.
-	 - dates
+	 - roles
+	 - dates (sign up)
+         - audit log (role membership)
  - permissions
 	 - customizable groups have customizable permissions, users are added to groups
  - user management
