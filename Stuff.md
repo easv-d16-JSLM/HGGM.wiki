@@ -34,7 +34,7 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 	 - BookStack
 	 - add other generic iframes
  - Teamspeak
-	 - add groups on TS based on those in HGGM
+	 - add groups on TS based on those in HGGM (server groups, cahnnels groups)
 	 - TS query
  - Events
 	 - announcing events
