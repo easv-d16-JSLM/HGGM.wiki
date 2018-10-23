@@ -14,6 +14,9 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
  - LDAP, etc. identity provider (server)
  - User profile
 	 - qualifications
+	   - if user has a qualification
+	   - if user is elligable to award qualification to other users
+	   - who awarded user a qualification
 	 - roles
 	 - dates (sign up)
          - audit log (role membership)
