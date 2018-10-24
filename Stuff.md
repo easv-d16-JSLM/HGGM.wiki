@@ -66,3 +66,9 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
  - Donations
  - Custom theme
  - Notifications
+## Additional
+* Attendance
+After the event mark who has actually attended it provide data about that to officers. Marking as in, someone will actually tick checkboxes to confirm that the user attended One addition to the attendance feature, there should be an option to mark events (right now we have official and unofficial events) if the attendance is mandatory or not (and that should be taken into account with stats) also overall attendance should be usable as a sign up restriction (only allow members with x% or more to sign up), or some kind of priority sign-up (we used to open sign ups for members with good attendance a few hours sooners, so the can snach the best spots).
+*  I would need the app with czech localization. (I will create a translation myself, but will nedd a framework for it)
+As far as I am concerned it could just be a drop-in string table. If you want somehting advanced feel free.(edited)
+* Our unit is divided into segments for managing the "out of game" issues and kinda policing and supporting members (each member is assigned to a segment and each segment has a leader, and officers responsible for members in that segment). It might not really need any implementation (I am thinking just use qualifications as tags or something) but if you can think of designing generic and elegant solution...
