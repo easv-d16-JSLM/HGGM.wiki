@@ -19,6 +19,8 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 	   - who awarded user a qualification
 	 - *roles
 	 - dates (sign up)
+         - text field that all of members can see and user can edit[NEW]
+         - text field only officers can see and edit (internal notes)[NEW]
          - audit log (role membership)
  - *permissions
 	 - customizable groups have customizable permissions, users are added to groups
