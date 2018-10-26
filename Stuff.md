@@ -34,6 +34,7 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 	 - ***Discourse**
 	 - owncloud
 	 - BookStack
+         - PhotoLibrary (ie lychee)
 	 - add other generic iframes
  - Teamspeak
 	 - add groups on TS based on those in HGGM (server groups, cahnnels groups)
