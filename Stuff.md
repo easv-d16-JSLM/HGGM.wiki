@@ -32,7 +32,8 @@ is HR self hosted tool for big and/or complex clans, guilds, units, generally gr
 	 - recruit registers, applies for membership, coordinates with recruiter, passes interview, gets elevated to FNG
  - *Embeded apps
 	 - ***Discourse**
-	 - owncloud
+	 - nextcloud
+         - Wekan (or similar Kanban / trello like thing)
 	 - BookStack
          - PhotoLibrary (ie lychee)
 	 - add other generic iframes
